@@ -1,0 +1,29 @@
+[data-mode="pro"] {
+  --mode-ink: #18517b;
+  --mode-tint: #e5f1fa;
+}
+[data-mode="rush"] {
+  --mode-ink: #87500d;
+  --mode-tint: #fff1cd;
+}
+[data-mode="party"] {
+  --mode-ink: #683780;
+  --mode-tint: #f3e9f8;
+}
+
+.modeCard[data-mode] .modeHead,
+.choice[data-mode] .level,
+body[data-mode] .hero {
+  background: var(--mode-tint);
+  color: var(--mode-ink);
+}
+.modeCard[data-mode] .modeNo { border-color: currentColor; }
+.modeCard[data-mode] .modeHead h3,
+.choice[data-mode] h2,
+.choice[data-mode] .printed,
+body[data-mode] .hero h1,
+body[data-mode] .hero .name,
+body[data-mode] .hero .kicker { color: var(--mode-ink); }
+body[data-mode] .hero p:not(.name) { color: #18344c; }
+body[data-mode="rush"] .hero .pill { color: white; }
+body[data-mode="party"] .card.set-aside { background: #faf8f5; }

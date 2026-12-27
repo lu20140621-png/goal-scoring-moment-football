@@ -3,17 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#164c72">
-<title>快速达阵模式玩法 · Tails &amp; Tackles</title>
+<meta name="theme-color" content="#87500d">
+<title>达阵冲刺玩法 · Tails &amp; Tackles</title>
 <meta name="description" content="分成两队，把球跑进或传进对方端区。每达阵一次拿一张计分牌，先拿到三张的队立刻赢。">
 <link rel="alternate" hreflang="en" href="../quick-play-rules.html">
 <link rel="stylesheet" href="rules.css">
+<link rel="stylesheet" href="../mode-colors.css">
 </head>
-<body class="quick">
+<body class="quick" data-mode="rush">
 <div class="wrap" id="top">
 <header class="top"><span class="brand" lang="en">TAILS &amp; TACKLES</span><nav class="links" aria-label="说明书导航"><a href="./">← 选择模式</a><a lang="en" hreflang="en" href="../quick-play-rules.html">English</a></nav></header>
 <main>
-<header class="hero"><p class="name" lang="en">Quick Play</p><h1>快速达阵模式</h1><p>分成两队，把球跑进或传进对方端区。每达阵一次拿一张计分牌，先拿到三张的队立刻赢。</p></header>
+<header class="hero"><p class="name" lang="en">Touchdown Rush</p><h1>达阵冲刺</h1><p>红绿两队跑球、传球，哪队先达阵三次就赢。玩熟了可以试试<a href="game-day.html">达阵冲刺·进阶版</a>，再加上四档进攻、踢球和四节计分。</p></header>
 <nav class="toc" aria-label="本页目录">
 <a href="#setup">开局发牌</a>
 <a href="#field">摆球场</a>
@@ -35,7 +36,7 @@
 <section class="rule" id="field">
 <h2>两颗小球放在同一条线上</h2>
 <p>摊开桌布，把红绿迷你球一起放在中场 50 码线。红往绿端区进攻，绿往红端区进攻。<b>小球看位置，FOOTBALL 牌看谁持球。</b>拿出骰子，档数圆片收起来。</p>
-<p>每次普通进攻成功走 10 码，从中场一路到端区的顺序是 50 → 对方 40 → 30 → 20 → 10 → 端区。每次先把攻防算完，再一起移动两颗小球。只被拦住时留在原地。达阵或开始新的一节时，两颗小球都回中场。截球或掏球成功时，两颗小球留在原地，交换球权。</p>
+<p>每次普通进攻成功走 10 码，从中场一路到端区的顺序是 50 → 对方 40 → 30 → 20 → 10 → 端区。每次先把攻防算完，再一起移动两颗小球。只被拦住时留在原地。达阵后如果还要继续比赛，两颗小球回中场。换节时，两颗小球留在上一节结束的那条码线。截球或掏球成功时，两颗小球留在原地，交换球权。</p>
 </section>
 <section class="rule" id="deal">
 <h2>掷骰开球，每节最多 10 分钟</h2>
@@ -43,10 +44,10 @@
 </section>
 <section class="rule" id="offense">
 <h2>准备好再出一张跑球或传球</h2>
-<ol><li><strong>出牌前</strong>，可以把 FOOTBALL 免费交给场上另一只队友，不花牌，也不推进。确定谁拿球，报出它的名字。准备阶段用的魔法和技能也在这时用。</li>
+<ol><li><strong>每次进攻成功、仍是你队持球时</strong>，先把小球推进，再进入下一次进攻的准备阶段。持球动物可以自己留球，也可以在出牌前把 FOOTBALL 交给场上的队友。交球不花牌，也不额外推进。确定谁拿球，报出它的名字。准备阶段用的魔法和技能也在这时用。</li>
 <li>选<strong>跑球 RUN</strong>，成功就走 10 码，原来的动物继续持球。选<strong>传球 PASS</strong>，先点名传给哪只队友，成功才走 10 码，并把 FOOTBALL 交给接球者。两个人玩也能在自己的两只动物间传球。</li>
 <li><strong>等对手回应。</strong>一旦出了 RUN 或 PASS，不能为了躲防守临时换持球者。算完再移小球、弃用过的行动牌。若只被拦住，原队继续在原地准备下一次进攻，再报一次谁拿球。</li></ol>
-<p class="example">比如红狗出 RUN，绿队出 TACKLE，红猫打出 BLOCK 帮狗挡开。没有别的效果，红队就走 10 码。绿队这次不能再补一张 TACKLE。下一次出牌前，红队可以换持球动物。</p>
+<p class="example">比如红狗出 RUN，绿队出 TACKLE，红猫打出 BLOCK 帮狗挡开。没有别的效果，红队就走 10 码。绿队这次不能再补一张 TACKLE。红狗这时可以把 FOOTBALL 交给红猫。两颗小球留在刚推进到的位置，红队报“猫拿球！”再出下一张。</p>
 </section>
 <section class="rule" id="defense">
 <h2>看对方打的是 RUN 还是 PASS</h2>
@@ -54,7 +55,7 @@
 <div><dt>对方跑球</dt><dd>出 <b>TACKLE</b>，让它停在原地。也可改出 <b>STRIP</b> 试着掏球。等能用的技能和魔法处理完，再掷一颗骰。5 或 6，防守动物在原地拿球。1 到 4，照常让对方跑。本次不能再补一次普通防守。</dd></div>
 <div><dt>对方传球</dt><dd>出 <b>INTERCEPTION</b>。如果没被挡，防守者拿走 FOOTBALL，两颗小球留在原地，从原地开始进攻。STRIP 不能对传球用。</dd></div>
 <div><dt>队友被防住</dt><dd>任一进攻队友可以出 <b>BLOCK</b>，挡掉一次 TACKLE 或 INTERCEPTION。BLOCK 挡不住 STRIP。每次进攻，防守方最多出一次普通防守。时机合适的魔法和角色仍能回应。</dd></div>
-<div><dt>决定不防</dt><dd>如果全队都没出防守行动牌、魔法或角色技能，对方普通进攻成功推进 10 码后，可以选一位防守方动物摸 1 张行动牌。有剩牌才摸，全队一共一张。</dd></div>
+<div><dt>决定不防</dt><dd>如果全队都没出防守行动牌、魔法或角色技能，对方普通进攻成功推进 10 码后，可以选一位防守方动物摸 1 张行动牌。有剩牌才摸，全队一共一张。<b>如果是魔法让球推进，或靠魔法加强的进攻成功推进，防守方这次不能摸牌。</b>比如用泰坦之力跑成 20 码，对手就算没防也不摸。</dd></div>
 </dl>
 </section>
 <section class="rule" id="actions">
@@ -76,11 +77,11 @@
 <p>先看在场队友能不能跑、传、用技能换牌种，或找狼帮忙。也可以先用还没用过的合法抽牌效果。若只有持球队整队都攻不了，就在原地交给另一队，对方从同一条线往反方向攻。比如红队在绿队 10 码线交球，绿队是从<b>自己的 10 码线</b>开始。</p>
 <h3>计时响了，或者双方都攻不了了</h3>
 <p>计时响时，打完正在进行的这次攻防再换节。如果时间没到，但两队都无法合法进攻，可以先选择用狮子、浣熊或迷雾等合法效果，再检查一次。仍然都攻不了，就提前换节。</p>
-<p>换节时收回并重洗所有行动牌，每只动物重新拿 7 张。两颗小球回 50，上一节还差几码都清零。保留达阵次数、角色和没用过的魔法。混乱限制到期，每节技能恢复，虎的整场次数照旧。每节轮流先攻，比如红、绿、红、绿，直到有人达阵三次。</p>
+<p>换节时收回并重洗所有行动牌，每只动物重新拿 7 张。<b>两颗迷你橄榄球原地不动。</b>比如红队先攻，第一节结束时球在绿队 10 码线。第二节轮绿队先攻，就从绿队自己的 10 码线往红队端区打。保留达阵次数、角色和没用过的魔法。混乱限制到期，每节技能恢复，虎的整场次数照旧。每节轮流先攻，比如红、绿、红、绿，直到有人达阵三次。</p>
 </section>
 <section class="rule" id="magic">
-<h2>这 20 张魔法，在快速模式怎么用？</h2>
-<p>每只动物整场起手两张，不补发。出过的单独放，即使被挡也用掉。准备时用的牌要在进攻前说。加强跑球或传球的要跟着进攻出。只要时机合适，同一次攻防可以有多张魔法。两种效果都把距离改成 20 码时，合起来仍走 20 码。</p><div class="refs">
+<h2>这 20 张魔法，在达阵冲刺里怎么用？</h2>
+<p>每只动物整场起手两张，不补发。出过的单独放，即使被挡也用掉。准备时用的牌要在进攻前说。加强跑球或传球的要跟着进攻出。只要时机合适，同一次攻防可以有多张魔法。两种效果都把距离改成 20 码时，合起来仍走 20 码。魔法推进成功，对手没有补摸牌。</p><div class="refs">
 <details><summary>时间暂停 <span lang="en">Time Stop</span></summary><p>我方刚宣布跑球或传球时，点名对方一只动物。这次攻防它不能出行动牌。其他动物和合法魔法照常。</p></details>
 <details><summary>移动球门 <span lang="en">Goalpost Warp</span></summary><p>对方已经攻过中场、准备下一次跑或传时，两颗小球一起往对方自己的端区退 10 码。</p></details>
 <details><summary>飞行 <span lang="en">Flight</span></summary><p>跟自己的 RUN 一起出。对手这次不能用 TACKLE 或 STRIP，仍能用魔法应对。</p></details>

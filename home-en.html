@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#125187">
 <title>Tails &amp; Tackles | A Football Card Game with a Magical Twist</title>
-<meta name="description" content="Tails &amp; Tackles is a football card game with a magical twist. Explore Game Day, Quick Play, and Pigskin Frenzy modes.">
+<meta name="description" content="Tails &amp; Tackles is a football card game with a magical twist. Explore Touchdown Rush Pro, Touchdown Rush, and Pigskin Frenzy modes.">
 <link rel="alternate" hreflang="zh-CN" href="zh/">
 <style>
 
@@ -190,6 +190,7 @@ button{color:inherit}
 .navLanguage{color:#fff;font-weight:800;font-size:14px;text-underline-offset:3px;white-space:nowrap}
 @media(max-width:520px){.navRight{flex-wrap:wrap;justify-content:flex-end;gap:5px 9px}.navLanguage{font-size:12px}}
 </style>
+<link rel="stylesheet" href="mode-colors.css">
 </head>
 <body>
 <div class="page">
@@ -229,12 +230,12 @@ button{color:inherit}
 
     <div class="sectionIntro">
       <h2>CHOOSE YOUR GAME <span aria-hidden="true">🏈</span></h2>
-      <p>Three game modes, three difficulty levels. New to football or playing with kids? Start with Pigskin Frenzy. Game Day is for experienced football fans.</p>
+      <p>For team play, start with Touchdown Rush. Move up to Touchdown Rush Pro for downs, kicks and four quarters. With four or more players, try Pigskin Frenzy for an individual card game.</p>
     </div>
 
     <section class="modeGrid" id="gameModes" aria-label="Game modes">
-      <a class="modeCard strategy" id="strategyCard" href="game-day-cards.html?v=rulebooks-20261220" aria-label="Open the Game Day rulebook">
-        <div class="modeHead"><span class="modeNo">01</span><h3>GAME DAY<br>MODE</h3><span class="modeIcon" aria-hidden="true">🏆</span></div>
+      <a class="modeCard strategy" data-mode="pro" id="strategyCard" href="game-day-cards.html?v=rulebooks-20261227" aria-label="Open the Touchdown Rush Pro rulebook">
+        <div class="modeHead"><span class="modeNo">01</span><h3>TOUCHDOWN<br>RUSH PRO</h3><span class="modeIcon" aria-hidden="true">🏆</span></div>
         <div class="modeVisual">
           <div class="artCards" aria-hidden="true">
             <img class="cardArt" data-webp="cards/tackle-card.webp" data-png="cards/tackle-card.png" src="cards/tackle-card.webp" alt="">
@@ -245,14 +246,14 @@ button{color:inherit}
         </div>
         <div class="modeBottom">
           <div class="modeFit"><span class="modeDifficulty hard">HARD · ADVANCED</span><span class="fitAudience">BEST FOR FOOTBALL FANS</span></div>
-          <p class="modeDescription">For players familiar with American football. Four quarters, downs, kicking, Magic and strategy make this the most challenging mode. <strong>Not recommended for beginners or families playing with younger kids.</strong></p>
+          <p class="modeDescription">The advanced version of Touchdown Rush. Manage four downs, choose when to kick, and finish four quarters with more points than the other team.</p>
           <div class="featureRow"><span class="feature">4 QUARTERS</span><span class="feature">DOWNS + KICKS</span><span class="feature">FULL STRATEGY</span></div>
-          <div class="enter">OPEN GAME DAY RULES <span class="enterArrow" aria-hidden="true">➜</span></div>
+          <div class="enter">OPEN TOUCHDOWN RUSH PRO RULES <span class="enterArrow" aria-hidden="true">➜</span></div>
         </div>
       </a>
 
-      <a class="modeCard quick" id="quickCard" href="quick-play-rules.html?v=rulebooks-20261220" aria-label="Open the Quick Play rulebook">
-        <div class="modeHead"><span class="modeNo">02</span><h3>QUICK PLAY<br>MODE</h3><span class="modeIcon" aria-hidden="true">⚡</span></div>
+      <a class="modeCard quick" data-mode="rush" id="quickCard" href="quick-play-rules.html?v=rulebooks-20261227" aria-label="Open the Touchdown Rush rulebook">
+        <div class="modeHead"><span class="modeNo">02</span><h3>TOUCHDOWN<br>RUSH</h3><span class="modeIcon" aria-hidden="true">⚡</span></div>
         <div class="modeVisual">
           <div class="artCards" aria-hidden="true">
             <img class="cardArt" data-webp="cards/block-card.webp" data-png="cards/block-card.png" src="cards/block-card.webp" alt="">
@@ -263,26 +264,26 @@ button{color:inherit}
         </div>
         <div class="modeBottom">
           <div class="modeFit"><span class="modeDifficulty medium">MEDIUM · SOME CHALLENGE</span><span class="fitAudience">BEGINNERS + FAMILIES</span></div>
-          <p class="modeDescription">A lighter option for first-time players and families playing with kids. Race to three touchdowns without four-down limits or field goals. <strong>There are still rules to learn—choose Pigskin Frenzy if you want the easiest game.</strong></p>
+          <p class="modeDescription">Learn the team game here. Run, pass and hand off to a teammate between plays. The first team to score three touchdowns wins.</p>
           <div class="featureRow"><span class="feature">FIRST TO 3 TDs</span><span class="feature">NO 4 DOWNS</span><span class="feature">SOME STRATEGY</span></div>
-          <div class="enter">OPEN QUICK PLAY RULES <span class="enterArrow" aria-hidden="true">➜</span></div>
+          <div class="enter">OPEN TOUCHDOWN RUSH RULES <span class="enterArrow" aria-hidden="true">➜</span></div>
         </div>
       </a>
 
-      <a class="modeCard casual" id="casualCard" href="casual-rules-en.html?v=rulebooks-20261220" aria-label="Open the Pigskin Frenzy rulebook">
-        <div class="modeHead"><span class="modeNo">03</span><h3>PIGSKIN<br>FRENZY MODE</h3><span class="modeIcon" aria-hidden="true">🎉</span></div>
+      <a class="modeCard casual" data-mode="party" id="casualCard" href="casual-rules-en.html?v=rulebooks-20261227" aria-label="Open the Pigskin Frenzy rulebook">
+        <div class="modeHead"><span class="modeNo">03</span><h3>PIGSKIN<br>FRENZY</h3><span class="modeIcon" aria-hidden="true">🎉</span></div>
         <div class="modeVisual">
           <div class="artCards" aria-hidden="true">
             <img class="cardArt" data-webp="cards/interception-card.webp" data-png="cards/interception-card.png" src="cards/interception-card.webp" alt="">
             <img class="cardArt" data-webp="cards/football-card.webp" data-png="cards/football-card.png" src="cards/football-card.webp" alt="">
-            <div class="cardArt stripArt" role="img" aria-label="STRIP Action Card preview — updated game mechanic"><strong>Strip</strong><span aria-hidden="true">🏈</span><small>FUMBLE!</small></div>
+            <div class="cardArt stripArt" role="img" aria-label="STRIP Action Card preview — updated game mechanic"><strong>Strip</strong><span aria-hidden="true">🏈</span><small>REVERSE!</small></div>
           </div>
           <span class="modeSticker">CARD Chaos!</span>
         </div>
         <div class="modeBottom">
-          <div class="modeFit"><span class="modeDifficulty easy">EASY · SIMPLEST MODE</span><span class="fitAudience">FOR EVERYONE</span></div>
-          <p class="modeDescription">Our easiest, most casual mode—great for beginners, families with kids, and mixed-experience groups. <strong>No football knowledge needed.</strong> Collect the most of 8 mini footballs before they run out or the 15-minute timer ends.</p>
-          <div class="featureRow"><span class="feature">15 MINUTES</span><span class="feature">8 MINI FOOTBALLS</span><span class="feature">ONE-USE MAGIC</span></div>
+          <div class="modeFit"><span class="modeDifficulty easy">EASY · SIMPLEST MODE</span><span class="fitAudience">4–8 PLAYERS</span></div>
+          <p class="modeDescription">Everyone plays for themselves. Each time you draw the FOOTBALL card, take one mini football. <strong>Draw it for the third time and you win immediately.</strong></p>
+          <div class="featureRow"><span class="feature">30 MINUTES</span><span class="feature">4–8 PLAYERS</span><span class="feature">FIRST TO 3</span></div>
           <div class="enter">OPEN PIGSKIN FRENZY RULES <span class="enterArrow" aria-hidden="true">➜</span></div>
         </div>
       </a>

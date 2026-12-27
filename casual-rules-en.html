@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#125187">
-<meta name="description" content="Pigskin Frenzy Mode rulebook: 15-minute football card game, 8 mini footballs, all 6 Action Cards, 6 Scoring Card abilities and 20 one-use Magic Cards.">
+<meta name="theme-color" content="#683780">
+<meta name="description" content="Pigskin Frenzy for 4–8 players. Draw FOOTBALL three times to win. Learn the 30-minute game, the six-card turn limit and the card effects.">
 <title>Pigskin Frenzy Mode | Official Rulebook — Tails &amp; Tackles</title>
 <link rel="alternate" hreflang="zh-CN" href="zh/pigskin-frenzy.html">
 <script>
@@ -52,16 +52,17 @@ footer{text-align:center;color:#5c7483;font-size:12px;padding:20px}
 .timing{display:inline-flex;align-self:flex-start;margin:1px 0 9px;padding:5px 9px;border:1px solid #aac2d5;border-radius:7px;background:#e6f2ff;color:#18496b;font:900 11px/1.2 "Trebuchet MS",Arial,sans-serif}.timing-reaction{background:#ffebcd;border-color:#e0bc84;color:#66420d}.timing-any{background:#f1e7ff;border-color:#baa4dd;color:#603d87}.legendTiming{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.legendTiming .timing{margin-bottom:2px}
 .crossref{clear:both;border-top:1px solid #d8e5ed;padding-top:10px;margin-top:15px;font-size:12px;font-weight:750;color:#4c6d82}.crossref a{color:#176095;text-decoration:underline;text-underline-offset:2px}
 </style>
+<link rel="stylesheet" href="mode-colors.css">
 </head>
-<body>
+<body data-mode="party">
 <div class="wrap">
 <header class="top"><div class="brand">🏈 TAILS &amp; TACKLES <small>PIGSKIN FRENZY · MODE 3</small></div>
 <div class="actions"><a class="link" href="home-en.html">← <span class="en">Game Modes</span></a><a class="link" lang="zh-CN" hreflang="zh-CN" href="zh/pigskin-frenzy.html">中文规则</a></div></header>
-<div class="hero"><span class="kicker"><span class="en">MODE 3 · EASY · FOR EVERYONE</span></span><h1>🏈 PIGSKIN FRENZY</h1>
-<p class="en">Draw cards, pull off wild tricks, and collect mini footballs! No animal roles or football knowledge needed. This is the easiest of the three modes.</p>
+<div class="hero"><span class="kicker"><span class="en">MODE 03 · INDIVIDUAL PARTY GAME</span></span><h1>🏈 PIGSKIN FRENZY</h1>
+<p class="en">Each time you draw the FOOTBALL card, take one mini football. Draw it for the third time and you win on the spot. Everyone plays for themselves.</p>
 
-<div class="metrics"><span class="metric">⏱️ 15 MIN</span><span class="metric">🏈 8 MINI FOOTBALLS</span><span class="metric en">🏆 MOST FOOTBALLS WINS</span></div></div>
-<div class="notice"><span class="en"><b>Reading guide:</b> Each rule is explained in one chapter only. Read Chapters 1–8 in order, or use the chapter links to find a procedure. Unresolved special situations are listed in Chapter 9.</span></div>
+<div class="metrics"><span class="metric">⏱️ 30 MIN</span><span class="metric">4–8 PLAYERS</span><span class="metric en">🏆 FIRST TO 3</span></div></div>
+
 <nav class="toc" aria-label="Chapters">
 <a href="#goal"><span class="en">Goal</span></a>
 <a href="#setup"><span class="en">Setup</span></a>
@@ -70,134 +71,104 @@ footer{text-align:center;color:#5c7483;font-size:12px;padding:20px}
 <a href="#action"><span class="en">Action Cards</span></a>
 <a href="#score"><span class="en">Scoring Cards</span></a>
 <a href="#magic"><span class="en">Magic Cards</span></a>
-<a href="#overtime"><span class="en">Scramble</span></a>
+<a href="#overtime"><span class="en">Time &amp; ties</span></a>
 <a href="#details"><span class="en">Edge Cases</span></a>
 </nav>
-<section class="sec" id="goal"><h2><span class="en">1. GOAL &amp; WINNING</span></h2>
-<img class="illustration" src="cards/football-card.webp" alt="FOOTBALL Card">
-<p class="en">Collect more mini footballs than anyone else. There are <b>8 mini footballs</b> in the shared supply.</p>
-<ol class="en"><li>Regular play ends when <b>all 8 mini footballs</b> have been claimed from the center, or when your <b>15-minute phone timer</b> expires.</li><li><b>Whichever happens first</b> ends regular play. The player holding the most mini footballs wins.</li></ol>
-
-<p class="en"><b>Tie for first:</b> If two or more players are tied for the most mini footballs, only those players enter the Football Scramble tiebreaker.</p>
-
-<p class="crossref en">↗ Learn how FOOTBALL scores in <a href="#football">Chapter 4</a>. For Football Scramble instructions, see <a href="#overtime">Chapter 8</a>.</p></section>
+<section class="sec" id="goal">
+<h2>1. How to win</h2>
+<img class="illustration" src="cards/football-card.webp" alt="The FOOTBALL card">
+<p><b>Draw FOOTBALL three times to win immediately.</b> Each draw earns you exactly one mini football. Only the player who drew the card scores. Nobody can take, cancel or spend that point.</p>
+<p>Play with <b>4–8 players</b> and set a <b>30-minute timer</b>. If nobody has won when it rings, use <a href="#overtime">the time-limit rule</a>.</p>
+</section>
 <section class="sec" id="setup">
-<h2><span class="en">2. GAME SETUP</span></h2>
-<ol class="en">
-<li>Set all <b>Role Cards</b> aside. They are only used when required by a Magic Card.</li>
-<li>Shuffle the <b>20 Magic Cards separately</b>. Deal <b>one random Magic Card to each player</b>. Keep the remaining Magic Cards in a separate face-down supply.</li>
-<li>Combine all <b>Action Cards and numbered Scoring Cards</b> into one regular deck and shuffle them together. Keep FOOTBALL out for now.</li>
-<li>Deal <b>five regular cards to each player</b>.</li>
-<li>Only after all starting hands are dealt, add the single <b>FOOTBALL Card</b> to the remaining regular draw pile and shuffle.</li>
-<li>Put all <b>eight mini footballs</b> in the center. Choose the starting player and direction. The starting player is <b>Player 1</b> for tracking rounds.</li>
-<li>Use a <b>phone timer</b> and set it for <b>15 minutes</b>. Start it when setup is complete and the first turn begins.</li>
+<h2>2. Deal the cards</h2>
+<ol>
+<li>Set the mat, Down Disks and Role Cards aside. Put the eight mini footballs in the center.</li>
+<li>Set aside the six Magic Cards listed in <a href="#magic">Magic Cards</a>. Shuffle the other 14 and deal <b>one Magic Card per player</b>. Keep it separate from the regular hand.</li>
+<li>Shuffle the Action Cards and numbered Scoring Cards together. <b>Deal each player eight regular cards.</b> Keep FOOTBALL out of the deal. Once everyone has a hand, shuffle the single FOOTBALL card into the remaining draw pile.</li>
+<li>Choose a starting player and direction. Start the 30-minute timer with the first turn.</li>
 </ol>
-
-<p class="crossref en">↗ The difference between a turn and a round is defined in <a href="#turn">Chapter 3</a>.</p>
 </section>
 <section class="sec" id="turn">
-<h2><span class="en">3. TURNS, ROUNDS &amp; HAND LIMIT</span></h2>
-<div class="good en"><b>Turn:</b> one player's individual turn. <b>Round:</b> one complete circuit of play, from the start of Player 1's turn until immediately before Player 1 begins their next turn. Any ongoing Magic Card effect lasts only until the end of that round.</div>
-
-<ol class="en">
-<li><b>Play cards:</b> On your turn, play any number of eligible Action, numbered Scoring and Magic Cards. Resolve each card and its responses fully before playing another.</li>
-<li><b>Reactions:</b> A card marked <b>REACTION</b> can be played only when its trigger occurs. For reactions to FOOTBALL, follow the call-and-raised-hand order in <a href="#football">Chapter 4</a>.</li>
-<li><b>Finish your turn:</b> When you finish playing cards, draw <b>one regular card</b>. If a card explicitly ends your turn, follow that effect instead of taking the normal end-of-turn draw.</li>
-<li><b>Five-card limit:</b> After the normal end-of-turn draw, discard extra regular cards until you hold <b>no more than five</b>. This limit is the same at every player count. <b>Magic Cards do not count</b>; you may temporarily hold more than five regular cards during your turn.</li>
-<li><b>Skipped turn:</b> A PASS skip is attached to the targeted player, not to a seat or direction. The next time that player's turn comes up, they skip exactly that one turn, take no actions and do not draw. Remove the skip after it is used. If STRIP changes direction before the skip is used, the marker stays with that player until their next turn comes up. Once a player's skip has been used, a later direction change does not skip them again. Different players may each have one pending skip, but skips cannot stack on the same player.</li>
+<h2>3. What to do on your turn</h2>
+<ol>
+<li><b>Play up to six regular cards total.</b> Count every Action Card and numbered Scoring Card you play this turn, including your own responses and cards paid for a doubled cost. A canceled card still counts. Magic Cards are separate. Another player’s reaction does not use one of your six. Resolve each card before playing the next.</li>
+<li><b>Draw one regular card</b> to finish your turn, even if you played zero cards or all six. If you draw FOOTBALL, score immediately.</li>
+<li><b>Discard down to five regular cards.</b> Your separate Magic Card does not count toward five. If you played a <a href="#score">10-Point Card</a> this turn and its effect resolved, you may keep your entire hand. Discarding for the hand limit does not count as playing cards.</li>
 </ol>
-
-<p class="crossref en">↗ Card abilities and timing are listed once in <a href="#action">Chapter 5</a>, <a href="#score">Chapter 6</a> and <a href="#magic">Chapter 7</a>.</p>
+<p><b>Example:</b> Four Action Cards plus two Scoring Cards use all six plays. If the 10-Point Card was one of the two, you still draw to finish and may keep the extra cards.</p>
+<p>A turn belongs to one player. A round runs from the starting player’s turn until just before their next turn. A player skipped by PASS takes no actions and draws nothing that turn. A skip stays with its target if direction changes. Each player can have at most one pending skip.</p>
 </section>
 <section class="sec" id="football">
-<h2><span class="en">4. FOOTBALL DRAWS &amp; REACTIONS</span></h2>
-<ol class="en">
-<li><b>Announce it:</b> There is only one FOOTBALL Card. Whenever you draw it, call out <b>“FOOTBALL!”</b> and pause for reactions. If PASS draws it, the PASS player must announce it too.</li>
-<li><b>Call and raise your hand:</b> Anyone who wants to react must call out the card they are playing <b>and raise a hand during the first response window</b>. Resolve all announced reactions in the order players call out and raise their hands. Close the first response window after every player has had one chance to signal. Once it closes, no new TACKLE may be added to this FOOTBALL event.</li>
-<li><b>TACKLE can steal FOOTBALL:</b> A player who signaled TACKLE in the first response window may take the FOOTBALL Card from whoever currently holds it. Another TACKLE that was already signaled later in the same window may take it back. If FOOTBALL changes hands through TACKLE or INTERCEPTION, the new holder must announce <b>“FOOTBALL is with me!”</b>; this does not reopen the first response window. No player who failed to signal in that window may join later. BLOCK may cancel a TACKLE that targets you.</li>
-<li><b>Resolve the score:</b> After all reactions finish, if the FOOTBALL draw was not stopped by SHATTER or ended by GOALPOST WARP returning the card to the draw pile, the player who holds FOOTBALL at the end takes <b>one mini football</b> from the center. One FOOTBALL draw can award <b>no more than one</b> mini football.</li>
-<li><b>Return FOOTBALL:</b> After the entire draw effect is resolved, return FOOTBALL to the regular draw pile and shuffle it in. If GOALPOST WARP was used, insert it at the chosen top-five position instead; during a multi-card draw, do this only after that full draw finishes.</li>
-<li><b>Multiple-card draws:</b> If an effect draws several cards, complete that full draw and all FOOTBALL reactions before returning FOOTBALL to the pile. If GOALPOST WARP was used, hold FOOTBALL outside the pile until the full draw finishes, then insert it at the chosen top-five position. The single FOOTBALL Card can appear at most once in that one draw effect.</li>
-<li><b>Empty draw pile:</b> If the regular draw pile runs out, shuffle the regular discard pile to make a new draw pile. Used Magic Cards stay in their separate Magic discard pile.</li>
+<h2>4. When you draw FOOTBALL</h2>
+<ol>
+<li><b>Show it and take one mini football immediately.</b> This works on any actual draw, including RUN, PASS, a Scoring Card, Magic or your end-of-turn draw. Looking at or revealing the top cards is not drawing them.</li>
+<li><b>Is it your third?</b> You win immediately, even during someone else’s turn or partway through a draw. There is no reaction window for the point. TACKLE, INTERCEPTION, BLOCK and Magic cannot take the ball or change who scored.</li>
+<li><b>Otherwise, shuffle FOOTBALL back in.</b> If you were instructed to draw several cards, keep FOOTBALL face up until you finish that batch, then shuffle it back into the regular draw pile. It counts as one of the cards drawn.</li>
 </ol>
-
-<p class="crossref en">↗ The exact effects and timing of PASS, TACKLE, INTERCEPTION and BLOCK are in <a href="#action">Chapter 5</a>.</p>
+<p><b>Example:</b> You play PASS and draw FOOTBALL for the second time. You take your second mini football. An opponent may still use INTERCEPTION to cancel the skip, but the point is already yours.</p>
 </section>
 <section class="sec" id="action">
-<h2><span class="en">5. ACTION CARDS — ALL 6</span></h2>
+<h2>5. The six Action Cards</h2>
 <div class="cards">
-<div class="card"><h3>Run</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Draw 1 card.</p></div>
-<div class="card"><h3>Pass</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Draw 1 card for yourself and give the next player in the current direction a one-turn skip marker. The marker stays with that player if STRIP changes direction before it is used; see Chapter 3. The same player cannot receive stacked PASS skips, but different players may each have one pending skip. If you draw FOOTBALL, announce it and follow Chapter 4. INTERCEPTION may cancel the skip and take the exact card you drew, even if a TACKLE has already moved it to another player's hand.</p></div>
-<div class="card"><h3>Tackle</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><div class="timing timing-reaction"><span class="en">FOOTBALL REACTION</span></div><p class="en">On your turn, take 1 card from another player's hand. When FOOTBALL is announced, you may also use TACKLE as a reaction to take it from its current holder. You must signal during the first response window. See Chapter 4 for response order and how an already-signaled TACKLE can take it back. BLOCK can cancel a TACKLE that targets you.</p></div>
-<div class="card"><h3>Interception</h3><div class="timing timing-reaction"><span class="en">REACTION TO PASS</span></div><p class="en">Any player may react to another player's PASS, not just the player being skipped. Cancel the skip and take the exact card drawn by the PASS player. If that card is FOOTBALL, announce “FOOTBALL is with me!” and resolve it using Chapter 4. INTERCEPTION takes that exact card even if a TACKLE has already moved it to another player's hand. BLOCK can cancel INTERCEPTION when it targets you.</p></div>
-<div class="card"><h3>Block</h3><div class="timing timing-reaction"><span class="en">REACTION</span></div><p class="en">When TACKLE or INTERCEPTION targets you, discard BLOCK to cancel that effect.</p></div>
-<div class="card"><h3>Strip</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Reverse the direction of play. Any pending PASS skip stays attached to its targeted player until that player's next turn comes up.</p></div>
+<div class="card"><h3>Run</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Play RUN to draw one regular card. Give opponents a chance to play TACKLE before you draw.</p></div>
+<div class="card"><h3>Pass</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Draw one regular card and give the next player in the current direction one skip. If you draw FOOTBALL, take your point immediately.</p></div>
+<div class="card"><h3>Tackle</h3><div class="timing timing-reaction"><span class="en">REACTION TO RUN</span></div><p class="en">When another player plays RUN, play TACKLE <b>before they draw</b> to cancel the draw from that RUN. Their normal end-of-turn draw still happens. A player targeted by TACKLE may respond with BLOCK.</p></div>
+<div class="card"><h3>Interception</h3><div class="timing timing-reaction"><span class="en">REACTION TO PASS</span></div><p class="en">React to another player’s PASS to cancel its skip and take the ordinary card they just drew. If PASS drew FOOTBALL, cancel only the skip. The person who drew FOOTBALL keeps the point.</p></div>
+<div class="card"><h3>Block</h3><div class="timing timing-reaction"><span class="en">REACTION</span></div><p class="en">When TACKLE or INTERCEPTION targets you, play BLOCK to cancel that response. For example, if you block a TACKLE, your RUN draw goes ahead.</p></div>
+<div class="card"><h3>Strip</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Reverse the direction of play. Any pending PASS skip stays with its original target.</p></div>
 </div>
-<p class="crossref en">↗ For the full reaction order and FOOTBALL scoring, see <a href="#football">Chapter 4</a>.</p>
 </section>
 <section class="sec" id="score"><h2><span class="en">6. NUMBERED SCORING CARDS — ALL 6</span></h2>
 <p class="en">The printed numbers identify card types, not game points in this mode.</p><div class="cards">
 <div class="card score"><h3>30-Point Card</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Immediately draw the top 5 cards. <b>Do not shuffle.</b></p></div>
 <div class="card score"><h3>20-Point Card</h3><div class="timing timing-reaction"><span class="en">REACTION</span></div><p class="en">As a reaction, cancel the effect of one Action Card or numbered Scoring Card being played. You cannot cancel Magic Cards or the FOOTBALL Card.</p></div>
-<div class="card score"><h3>10-Point Card</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">End your turn immediately. On your next turn, draw 3 cards.</p></div>
+<div class="card score"><h3>10-Point Card</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Play on your turn. Finish playing and take your usual end-of-turn draw. <b>This turn only, you may skip the discard down to five</b> and keep your whole hand. This card counts toward your six-card limit.</p></div>
 <div class="card score"><h3>6-Point Card</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Privately look at the top 5 cards of the shared deck. Rearrange those 5 cards in any order and put them back on top.</p></div>
 <div class="card score"><h3>3-Point Card</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Reveal the top 3 cards to everyone. Keep their order unchanged and return them to the top of the deck.</p></div>
 <div class="card score"><h3>1-Point Card</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Reshuffle the shared draw pile, then draw 1 card.</p></div>
 </div><p class="crossref en">↗ For the normal draw and FOOTBALL resolution procedures, see <a href="#turn">Chapter 3</a> and <a href="#football">Chapter 4</a>.</p></section>
 <section class="sec" id="magic">
-<h2><span class="en">7. MAGIC CARDS — ALL 20</span></h2>
-<p class="en">Each Magic Card is <b>single-use</b>. After use, place it <b>face up in the separate Magic discard pile</b>; Copycat can copy effects only from that pile. Any ongoing Magic effect lasts only until the end of the current round, as defined in Chapter 3. In regular play, exchange <b>1 mini football for 1 unused Magic Card</b>; return the paid mini football to the shared supply immediately. If no unused Magic Cards remain, you cannot exchange for one. No exchanges are allowed during Football Scramble.</p>
+<h2><span class="en">7. MAGIC CARDS IN THIS MODE</span></h2>
+<p><b>Use 14 of the 20 Magic Cards.</b> Set aside Goalpost Warp, Shatter, Phantom Pass, Spell Swap, Roll of Fate and Mystic Fog before dealing. Their printed Pigskin Frenzy effects conflict with scoring by a FOOTBALL draw alone.</p>
+<p>Each player gets one single-use Magic Card. After use, put it face up in the separate Magic discard pile. A round-long effect ends just before the starting player’s next turn. Mini footballs record successful draws and stay with their owner.</p>
 
 <div class="cards">
 <div class="card magic"><h3>01 · Time Stop</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Take one extra turn immediately after your current turn.</p></div>
-<div class="card magic"><h3>02 · Goalpost Warp</h3><div class="timing timing-reaction"><span class="en">REACTION TO FOOTBALL</span></div><p class="en">When another player announces FOOTBALL, call “GOALPOST WARP!” Take FOOTBALL from its current holder and return it face down to any one of the top five positions in the draw pile (counting from the top). This ends the current FOOTBALL event and awards no mini football. Later responses to this card have no target. For multi-card draws, follow Chapter 4's draw-pile timing.</p></div>
+<div class="card magic set-aside"><h3>02 · Goalpost Warp</h3><div class="timing"><span class="en">SET ASIDE IN MODE 3</span></div><p class="en">Leave this card out of the Pigskin Frenzy deck.</p></div>
 <div class="card magic"><h3>03 · Flight</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Look through the draw pile to locate FOOTBALL. Restore the exact original order.</p></div>
 <div class="card magic"><h3>04 · Gravity</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">For the rest of this round, every other player must use twice the normal number of <b>Action Cards or numbered Scoring Cards</b> to activate those abilities. Magic Cards are not affected. Players protected by Magic Barrier, Invincibility or Guardian are unaffected.</p></div>
 <div class="card magic"><h3>05 · Magic Barrier</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">For the rest of this round, other effects cannot cancel your card abilities or steal cards from your hand. Your Action and Scoring Card abilities still require only their normal one card. Gravity and Gale Force do not affect you.</p></div>
-<div class="card magic"><h3>06 · Shatter</h3><div class="timing timing-reaction"><span class="en">REACTION TO FOOTBALL</span></div><p class="en">When another player draws FOOTBALL, call “SHATTER!” That FOOTBALL draw awards no mini football. Resolve the remaining card handling using Chapter 4.</p></div>
+<div class="card magic set-aside"><h3>06 · Shatter</h3><div class="timing"><span class="en">SET ASIDE IN MODE 3</span></div><p class="en">Leave this card out of the Pigskin Frenzy deck.</p></div>
 <div class="card magic"><h3>07 · Time Rewind</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Set aside all Action Cards you played this turn. Return them to your hand at the start of your next turn. Their effects stay in play.</p></div>
 <div class="card magic"><h3>08 · Invincibility</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">For the rest of this round, other effects cannot cancel your card abilities or steal cards from your hand. Your Action and Scoring Card abilities still require only their normal one card. Gravity and Gale Force do not affect you.</p></div>
-<div class="card magic"><h3>09 · Phantom Pass</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Insert one unused Role Card into the draw pile as a trap. If a player draws it, take one mini football from that player. If nobody draws it before the game ends, the trap has no effect. All card backs look the same.</p></div>
+<div class="card magic set-aside"><h3>09 · Phantom Pass</h3><div class="timing"><span class="en">SET ASIDE IN MODE 3</span></div><p class="en">Leave this card out of the Pigskin Frenzy deck.</p></div>
 <div class="card magic"><h3>10 · True Sight</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Look through the draw pile to locate FOOTBALL. Restore the exact original order.</p></div>
 <div class="card magic"><h3>11 · Gale Force</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">For the rest of this round, every other player must use twice the normal number of <b>Action Cards or numbered Scoring Cards</b> to activate those abilities. Magic Cards are not affected. Players protected by Magic Barrier, Invincibility or Guardian are unaffected.</p></div>
 <div class="card magic"><h3>12 · Titan's Might</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">For your current turn, double the number of cards drawn by Action Card abilities. Scoring Card draws are not doubled.</p></div>
-<div class="card magic"><h3>13 · Chaos</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">All players shuffle their regular hands into the shared draw pile, then each draws the same number of regular cards they returned. If anyone draws FOOTBALL, announce it and resolve it using Chapter 4. Magic Cards are kept separate.</p></div>
-<div class="card magic"><h3>14 · Arcane Heist</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Choose <b>exactly one item</b> to steal: one mini football from any player or the shared center supply; one Magic Card from a player; or one regular card from a player's hand. You may take only one item total, not one of each. You cannot take any item from a player protected by Guardian. Magic Barrier and Invincibility protect cards in their user's hand.</p></div>
-<div class="card magic"><h3>15 · Guardian</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">For the rest of this round, other effects cannot cancel your card abilities or steal cards from your hand. Your Action and Scoring Card abilities still require only their normal one card. Gravity and Gale Force do not affect you. Arcane Heist cannot steal any item from you.</p></div>
+<div class="card magic"><h3>13 · Chaos</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Everyone counts their regular hand and shuffles it into the regular draw pile. In turn order starting with you, each player draws back the same number. If someone draws FOOTBALL, they score immediately, finish their batch if play continues, and shuffle FOOTBALL back in before the next player draws. Keep Magic hands separate.</p></div>
+<div class="card magic"><h3>14 · Arcane Heist</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Take one regular card or one unused Magic Card from another player’s hand. Magic Barrier, Invincibility and Guardian protect hands. Mini footballs stay with their owner.</p></div>
+<div class="card magic"><h3>15 · Guardian</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">For the rest of this round, other effects cannot cancel your card abilities or steal cards from your hand. You pay the normal cost for Action and Scoring Cards even under Gravity or Gale Force.</p></div>
 <div class="card magic"><h3>16 · Copycat</h3><div class="timing timing-any"><span class="en">ANY TIME</span></div><p class="en">Use COPYCAT whenever you choose, on your turn or right after another player uses a Magic Card. Choose 1 face-up Magic Card from the Magic discard pile and <b>resolve its effect immediately</b>, regardless of its original timing restriction. You cannot save the effect for later or take the original card from the discard pile.</p></div>
-<div class="card magic"><h3>17 · Spell Swap</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">On your turn, steal one mini football from another player who has at least one.</p></div>
+<div class="card magic set-aside"><h3>17 · Spell Swap</h3><div class="timing"><span class="en">SET ASIDE IN MODE 3</span></div><p class="en">Leave this card out of the Pigskin Frenzy deck.</p></div>
 <div class="card magic"><h3>18 · Invisibility</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">For the rest of this round, draw one regular card each time any player takes a turn, whether or not that player draws a card or plays an Action Card.</p></div>
-<div class="card magic"><h3>19 · Roll of Fate</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Roll two dice. If their total is greater than 6, take one available mini football from the shared supply.</p></div>
-<div class="card magic"><h3>20 · Mystic Fog</h3><div class="timing timing-turn"><span class="en">ON YOUR TURN</span></div><p class="en">Steal one mini football from a player of your choice.</p></div>
+<div class="card magic set-aside"><h3>19 · Roll of Fate</h3><div class="timing"><span class="en">SET ASIDE IN MODE 3</span></div><p class="en">Leave this card out of the Pigskin Frenzy deck.</p></div>
+<div class="card magic set-aside"><h3>20 · Mystic Fog</h3><div class="timing"><span class="en">SET ASIDE IN MODE 3</span></div><p class="en">Leave this card out of the Pigskin Frenzy deck.</p></div>
 </div>
-<p class="crossref en">↗ The one-round duration is defined in <a href="#turn">Chapter 3</a>. FOOTBALL reaction order is in <a href="#football">Chapter 4</a>.</p>
+<p class="crossref en">↗ The one-round duration is defined in <a href="#turn">Chapter 3</a>. For FOOTBALL draws, see <a href="#football">Chapter 4</a>.</p>
 </section>
-<section class="sec" id="overtime"><h2><span class="en">8. FOOTBALL SCRAMBLE — SUDDEN DEATH</span></h2>
-<p class="en">This is a <b>sudden-death race for the single FOOTBALL Card</b>, not another game of collecting eight mini footballs. Follow the setup steps below in order.</p>
-
-<ol class="en">
-<li><b>Who plays:</b> Only the tied leaders participate. Set aside everyone else's cards.</li>
-<li><b>Magic setup:</b> Gather <b>all 20 Magic Cards</b>, including previously used ones. Shuffle them and <b>deal them as evenly as possible</b> among the tied players. Put any remainder aside. Start a fresh, empty face-up Magic discard pile. Magic Cards remain one-use. <b>No buying extra Magic Cards during the scramble.</b></li>
-<li><b>Mix the regular cards:</b> Gather <b>all Action Cards and all numbered Scoring Cards</b>, mix them together and shuffle. <b>Keep the FOOTBALL Card out for now.</b></li>
-<li><b>Deal five FIRST:</b> From the complete mixed regular deck, deal <b>exactly 5 cards to each tied player</b>.</li>
-<li><b>THEN randomly remove half of the remaining regular cards:</b> Only <b>after everyone has five cards</b>, randomly remove <b>half of the regular cards still in the draw pile</b> and set them aside. <b>Do not remove cards before dealing or take back anyone's five starting cards.</b></li>
-<li><b>Insert FOOTBALL FACE UP:</b> Place the <b>one FOOTBALL Card face up</b> somewhere inside the reduced draw pile. <b>Keep it face up</b> while the other cards remain face down. Shuffle the pile well without flipping the FOOTBALL Card face down.</li>
-<li><b>Start:</b> Place the newly prepared draw pile in the center. Football Scramble has <b>no time limit</b>. Keep playing until someone grabs the face-up FOOTBALL Card. Regular Action, Scoring and Magic Card effects follow their existing timing rules; there is no Magic-for-mini-football exchange.</li>
-<li><b>FIRST TO GRAB WINS:</b> When the <b>face-up FOOTBALL Card appears during play</b>, players race to <b>physically grab that card</b>. The first player to get the FOOTBALL Card <b>wins the whole match immediately</b>. <b>No eight-mini-football count or additional score comparison.</b></li>
-</ol>
-
-<p class="crossref en">↗ For simultaneous reactions, see <a href="#details">Chapter 9</a>.</p></section>
+<section class="sec" id="overtime">
+<h2>8. When 30 minutes are up</h2>
+<p>If nobody has drawn FOOTBALL three times, count each player’s successful FOOTBALL draws. <b>The player with the most wins.</b> Count a FOOTBALL already drawn when the timer sounded. Do not start another draw.</p>
+<p><b>Tied for first?</b> Only the tied leaders play. Gather the regular cards and FOOTBALL, shuffle them face down, and take turns drawing one card at a time in the existing turn order. Ignore card abilities. The first tied player to draw FOOTBALL wins.</p>
+</section>
 <section class="sec" id="details">
-<h2><span class="en">9. SPECIAL SITUATIONS</span></h2>
-<p class="en">Use these rules whenever one of the following situations occurs.</p>
-
-<ol class="en">
-<li><b>Magic Card exchange:</b> During regular play, exchange 1 mini football for 1 unused Magic Card and return the paid mini football to the center. If no unused Magic Cards remain, no more exchanges can be made. Magic Card exchanges are not allowed during Football Scramble.</li>
-<li><b>Exactly simultaneous reactions:</b> If two players call out and raise their hands at exactly the same time, both players roll a die. The player with the higher roll chooses which reaction resolves first: their own or the other player's. If the dice show the same number, roll again.</li>
-</ol>
-
+<h2>9. When the supply runs out</h2>
+<p><b>Out of mini footballs?</b> Write down everyone’s total and return the tokens to the center. Keep adding later draws to the recorded totals. For example, two recorded draws plus one new token wins. The eight pieces are just counters.</p>
+<p><b>Out of regular cards?</b> Shuffle the regular discard pile to make a new draw pile. Keep the Magic discard separate. If no more regular cards are available partway through a multi-card draw, finish with the cards available, then return any FOOTBALL drawn.</p>
+<p><b>Simultaneous card responses:</b> If two players respond at exactly the same time, each rolls one die. The higher roller chooses which response resolves first. Reroll ties. This applies to eligible card responses only. A FOOTBALL draw scores as soon as it happens.</p>
 </section>
-<footer>TAILS &amp; TACKLES · PIGSKIN FRENZY · Organized rulebook · 2026-11-20</footer>
+<footer>TAILS &amp; TACKLES · PIGSKIN FRENZY</footer>
 </div>
 
 </body>
