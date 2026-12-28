@@ -26,4 +26,3 @@ body[data-mode] .hero .name,
 body[data-mode] .hero .kicker { color: var(--mode-ink); }
 body[data-mode] .hero p:not(.name) { color: #18344c; }
 body[data-mode="rush"] .hero .pill { color: white; }
-body[data-mode="party"] .card.set-aside { background: #faf8f5; }
